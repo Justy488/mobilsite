@@ -1,0 +1,170 @@
+/* Reset og grundopsætning */
+body {
+  background-color: #0554f2;
+  margin: 0;
+  font-family: "Merriweather", serif;
+}
+/* Navigation */
+nav {
+  background-color: #056cf2;
+  padding: 0.5em;
+  border-radius: 0.5em;
+}
+header ul {
+  list-style: none;
+  margin: 0;
+  padding: 1em;
+  display: flex;
+  flex-direction: column; /* mobil: links under hinanden */
+  gap: 1em;
+  background-color: #056cf2;
+}
+header li {
+  margin: 0;
+}
+a {
+  color: azure;
+  text-decoration: none;
+}
+.button {
+  font-size: 1em;
+  background-color: #056cf2;
+  padding: 0.8em;
+  border-radius: 1.2em;
+  display: block;
+  text-align: center;
+}
+.button:hover {
+  background-color: rgb(0, 0, 0);
+  color: aliceblue;
+}
+/* Overskrifter */
+h1 {
+  margin: 1em 0;
+  font-size: 2.5rem;
+  text-align: center;
+  color: #fff;
+  font-family: "Six Caps", sans-serif;
+}
+h2,
+h3 {
+  text-align: center;
+  color: #fff;
+  margin: 1em 0;
+}
+/* Tekst */
+p {
+  padding: 0.5em 1em;
+  margin: 0 auto 1.5em;
+  font-size: 1.1rem;
+  color: rgb(199, 204, 227);
+  line-height: 1.5;
+  max-width: 40ch;
+  text-align: center;
+}
+/* Billeder */
+
+.forside-billede {
+  width: 600px; /* dette er en okay pixel størrelse */
+  margin-left: 35em; /* beholder den gamle placering for nu */
+  height: auto;
+  display: block;
+  margin: 1em auto;
+}
+
+.min-computer-billede {
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin: 1em auto;
+  border-radius: 0.5em;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 2);
+  /* sådan som jeg forstår box-shadow så er det en måde på at gøre et billede skarpere, den benytter sig af en sort farve, derfor står der 0 på alle trepladser af rgba og alpha tror jeg gør den dominerende/kræftig*/
+}
+
+.operativ-system-billede {
+  max-width: 70%;
+  height: auto;
+  display: block;
+  margin: 2em auto;
+  border-radius: 0.5em;
+}
+
+.galleri-billede {
+  max-width: 90%;
+  height: auto;
+  display: block;
+  margin: 1.5em auto;
+  border-radius: 0.5em;
+}
+.komponenter-billede {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 2em auto;
+  border-radius: 0.5em;
+}
+
+.knap {
+  font-size: 1em;
+  background-color: rgb(0, 47, 255);
+  padding: 1em 2em;
+  margin: 0.5em auto 2em auto; /* auto centrerer knappen */
+  border-radius: 1.5em;
+  text-decoration: none;
+  display: block; /* skal være block for at auto virker */
+  width: fit-content; /* gør så den ikke fylder hele linjen */
+  color: white;
+}
+.knap:hover {
+  background-color: rgb(32, 189, 252);
+}
+/* Statistik */
+dl {
+  display: flex;
+  flex-direction: column; /* mobil: listeform */
+  gap: 1em;
+  text-align: center;
+  font-size: 1.2rem;
+}
+dt {
+  font-weight: bold;
+  color: #fff;
+}
+dd {
+  margin: 0;
+  color: rgb(199, 204, 227);
+}
+/* Footer */
+footer {
+  background-color: #056cf2;
+  padding: 1em;
+  margin: 1em;
+  border-radius: 0.5em;
+  text-align: center;
+}
+/* 💻 Desktop forbedringer */
+@media (min-width: 768px) {
+  header ul {
+    flex-direction: row; /* links ved siden af hinanden */
+    justify-content: center;
+  }
+  p {
+    max-width: 60ch;
+  }
+  dl {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+.mobil_1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.box02 {
+  grid-column: span 1;
+}
+.box04 {
+  grid-column: span 2;
+}
